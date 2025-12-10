@@ -1,0 +1,21 @@
+customer_name,product_name,quantity,price,amount,method,order-date
+Ava Wilson,Comet Headphones,2,149.5,149.98,credit_card,2025-01-15
+Ava Wilson,Pulse Mouse,1,49.99,149.98,credit_card,2025-01-15
+Elijah Anderson,Orbit Smartphone,2,799,799,credit_card,2025-01-22
+Elijah Anderson,Voyager Backpack,1,59.5,799,credit_card,2025-01-22
+Emma Davis,Stellar Laptop,1,1299.99,1079.99,debit_card,2025-01-18
+Emma Davis,"Atlas Monitor 27""",1,279.99,1079.99,debit_card,2025-01-18
+Harper Hall,Orbit Smartphone,3,799,129.99,paypal,2025-02-28
+Harper Hall,Pulse Mouse,2,49.99,129.99,paypal,2025-02-28
+Isabella Thomas,Flux Keyboard,1,89.95,89.95,debit_card,2025-03-12
+Isabella Thomas,Stellar Laptop,1,1299.99,89.95,debit_card,2025-03-12
+Liam Johnson,Nova Webcam,2,69.99,1299.99,credit_card,2025-02-10
+Liam Johnson,Arc Portable SSD 1TB,1,129.99,1299.99,credit_card,2025-02-10
+Mason Harris,Pixel Smartwatch,1,199.99,269.85,paypal,2025-02-03
+Mason Harris,Flux Keyboard,3,89.95,269.85,paypal,2025-02-03
+Noah Brown,Pixel Smartwatch,1,199.99,139.98,credit_card,2025-03-05
+Noah Brown,Arc Portable SSD 1TB,2,129.99,139.98,credit_card,2025-03-05
+Olivia Martin,"Atlas Monitor 27""",1,279.99,1299.99,credit_card,2025-02-20
+Olivia Martin,Voyager Backpack,1,59.5,1299.99,credit_card,2025-02-20
+Sophia Taylor,Stellar Laptop,1,1299.99,299.97,debit_card,2025-02-14
+Sophia Taylor,Comet Headphones,2,149.5,299.97,debit_card,2025-02-14
