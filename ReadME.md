@@ -1,5 +1,7 @@
 Prompts for copilot:
 
+1. Task 2:
+
 - Generate a csv file containing 15 synthetic customers with fields: customer_id, name, email, city. Customer IDs must be 1–15.
 
 - Generate a csv file with 10 products.
@@ -17,3 +19,11 @@ Values must match orders.json and products.json.
 - Generate payments csv file with 20 entries.
 Fields: payment_id, order_id, amount, method.
 Use simple values and valid order_id references.
+
+2. Task3:
+- Create a SQLite database file at: `./db/ecom.db`
+- Using sqlite3, create a script that:
+    Creates all tables with proper primary keys, foreign keys, auto-increment fields, and correct datatypes.
+    Reads all CSV files from ./data.
+    Ingests the CSV data into the tables in ecom.db.
+    Use sqlite3 and csv-parser. No ORM.
